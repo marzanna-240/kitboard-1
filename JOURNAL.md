@@ -91,4 +91,23 @@ Shortened the front of the pcb by a little and made it more symmetrical.
 
 **Total time spent: 12m**
 
+# December 17, 2026: BOM, Schematic and PCB changes.
+<!-- fabricate:entry 6653 -->
+
+Did what the reviewer said and swapped the Digikey parts for LCSC parts, all parts are now sourced from LCSC. 
+
+![](https://fabricate.hackclub-assets.com/05239259565acf10b94194235b4ae117f46089bc96f6bcb50dde234945f9faaf/image-png/image.png)
+
+I also took this as an opportunity to rework my PCB design slightly, since there were some parts of the design that I wasnt too satisfied by. 
+
+Cleaned up the routing for the left GPIO pins, i think it looks wayyy better now than it did before.
+![](https://fabricate.hackclub-assets.com/52996aa473a882ebd781d242e9b5ca2deccdfd38f4bed71412c73d03f4894379/image-png/image.png)
+
+Re-added the 0 Ohm resistors for the UART RXD and TXD lines.
+![](https://fabricate.hackclub-assets.com/babd90cdff4d782bbe89ec11e8eb682c68143ca6b4cc1ad18198bbaf9ed34024/image-png/image.png)
+
+Updated the schematic to clarify each part of the design and make it more readable.
+![](https://fabricate.hackclub-assets.com/b21dd199ca4b098e84ded6e9f7a86f5fd9a1de59cad1e72d9fa7ef5a021e1a92/image-png/image.png)
+
+**Total time spent: 1h 24m**
 
