@@ -11,6 +11,7 @@
   <li>32 GPIO pins</li>
   <li>Bluetooth support</li>
   <li>Simple 2 layer PCB</li>
+  <li>5v and 3.3v pins</li>
 </ul>
 
 # Schematic
