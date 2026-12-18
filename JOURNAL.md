@@ -111,3 +111,13 @@ Updated the schematic to clarify each part of the design and make it more readab
 
 **Total time spent: 1h 24m**
 
+# December 18, 2026: Swapped WROOM-2 for WROOM-1
+<!-- fabricate:entry 6717 -->
+
+Swapped the WROOM-2 chip for a WROOM-1 since LCSC didnt have any 2s, the design is relatively the same except for the grounding pads under the WROOM-1. 
+
+![](https://fabricate.hackclub-assets.com/6bf97f6d767f8f933396e303b1f31957138b6ade53ad3bf612abcc942d77277f/image-png/image.png)
+
+Updated my BOM and submission.
+
+**Total time spent: 30m**
