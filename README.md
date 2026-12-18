@@ -1,9 +1,9 @@
 # Kitboard-1
-##### An ESP-32-S3-WROOM-2 Devboard with an 8x6 Charlieplexed red LED matrix and USB-C port with UART.
+##### An ESP-32-S3-WROOM-1 Devboard with an 8x6 Charlieplexed red LED matrix and USB-C port with UART.
 
 # Key Features
 <ul>
-  <li>ESP32-S3-WROOM-2 Microcontroller with onboard PCB antenna</li>
+  <li>ESP32-S3-WROOM-1 Microcontroller with onboard PCB antenna</li>
   <li>Charlieplexed LED matrix with 48 red LEDs</li>
   <li>AMS1117-3.3 Regulator for stable 3.3v power output</li>
   <li>Status LED for indicating when the board is powered up</li>
@@ -21,11 +21,11 @@ Designed in KICAD over the course of around a week, this is my first Hackclub pr
 
 # PCB
 Top layer (Signal)
-<img width="1496" height="808" alt="image" src="https://github.com/user-attachments/assets/fdac239d-e54b-494d-b009-7ae90c36a4a1" />
+<img width="1334" height="662" alt="image" src="https://github.com/user-attachments/assets/2521740e-2649-4f50-93ae-70321755b0a9" />
 Bottom Layer (GND)
-<img width="1458" height="748" alt="image" src="https://github.com/user-attachments/assets/5b280f30-c08e-43d2-88bd-b8e784bb47ed" />
+<img width="1340" height="664" alt="image" src="https://github.com/user-attachments/assets/5f5679b0-752e-490c-88b7-243c0a618cee" />
 Both
-<img width="1438" height="694" alt="image" src="https://github.com/user-attachments/assets/caedb84f-6aad-4ff8-acce-a83add2d0bdf" />
+<img width="1366" height="654" alt="image" src="https://github.com/user-attachments/assets/0f4699c8-33d1-46e5-a2c4-91199f295bea" />
 
 # 3D View
 Top
